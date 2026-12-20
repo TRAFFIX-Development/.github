@@ -37,6 +37,19 @@ Our first project is a Java-based educational expert system that analyses manual
 
 ---
 
+## Our Team
+
+TRAFFIX Development is built by a student team working together on software engineering, problem-solving, and collaborative development.
+
+| Team member | GitHub profile | Role |
+|---|---|---|
+| Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Project Lead |
+| Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Maintainer |
+| Ahir Saha | GitHub profile pending | Contributor |
+| Rudranil Nath | GitHub profile pending | Contributor |
+
+---
+
 ## Participating in Discussions
 
 TRAFFIX Discussions is our shared space for communication, collaboration and technical exchange.
