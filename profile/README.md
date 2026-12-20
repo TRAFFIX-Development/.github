@@ -37,6 +37,35 @@ Our first project is a Java-based educational expert system that analyses manual
 
 ---
 
+## Participating in Discussions
+
+TRAFFIX Discussions is our shared space for communication, collaboration and technical exchange.
+
+### Where to participate
+
+- **Announcements:** Read official project updates and notices.
+- **General:** Coordinate with the team and share everyday updates.
+- **Polls:** Participate in project decisions.
+- **Ideas & Design:** Propose features and discuss improvements.
+- **Questions & Help:** Ask technical questions and help fellow contributors.
+- **Progress & Demos:** Share experiments, milestones and demonstrations.
+
+### Discussion guidelines
+
+1. Keep conversations relevant to TRAFFIX and its projects.
+2. Be respectful and constructive when sharing feedback.
+3. Provide sufficient context when asking questions.
+4. Search existing discussions before creating duplicates.
+5. Use GitHub Issues for bugs and actionable tasks.
+6. Use Pull Requests for proposed code and documentation changes.
+7. Never share passwords, API keys or confidential information.
+
+We encourage curiosity, thoughtful discussion and collaboration. Every contributor should feel comfortable asking questions and sharing ideas.
+
+[Join TRAFFIX Discussions](https://github.com/orgs/TRAFFIX-Development/discussions)
+
+---
+
 ## Our approach
 
 | Principle | In practice |
