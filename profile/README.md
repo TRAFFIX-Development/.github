@@ -45,8 +45,9 @@ TRAFFIX Development is built by a student team working together on software engi
 |---|---|---|
 | Hardik Basu | [@Hbasu5](https://github.com/Hbasu5) | Contributor · Maintainer · Organization Owner · Repository Admin |
 | Rehan Mallick | [@R3y-Chan](https://github.com/R3y-Chan) | Contributor · Maintainer · Repository Admin |
-| Ahir Saha | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
-| Rudranil Nath | GitHub profile pending | Contributor · Maintainer · GitHub access pending |
+| Ahir Saha | [@DarkXypher](https://github.com/DarkXypher)  | Contributor · Maintainer |
+| Rudranil Nath | [@RNath](https://github.com/tapasinath88-design)  | Contributor · Maintainer |
+| Ujan Saha | [@UjanSaha123](https://github.com/UjanSaha123)  | Contributor · Maintainer |
 
 ---
 
